@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.next-e2e/
+next-env.d.ts
+out/
+.env*
+!.env.example
+.vercel/
+test-results/
+playwright-report/
+*.tsbuildinfo
+public/maplibre-worker.mjs
